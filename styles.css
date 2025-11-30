@@ -1,1 +1,8 @@
 /*  your css code here. If applicable */
+
+#main-container{
+	color: white;
+	background-color: black;
+	gap: 10px;
+	boder-radius:10px;
+}
